@@ -1,3 +1,9 @@
+:root {
+    --main-color:#1992d4;
+    --accent-color: #efb225;
+    --bg-color: #e2e8f0;
+}
+
 body {
     margin: 0;
 }
@@ -14,18 +20,92 @@ body {
     background-color: aquamarine;
     grid-row: 1/3;
     grid-column: 1/2;
+    color: white;
+    background-color: var(--main-color);
 }
 
 .sidebar-inner-div {
-    background-color: antiquewhite;
     padding-left: 20px;
     margin-bottom: 60px;
 }
 
 .header {
-    background-color: blueviolet;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.upper-header,
+.lower-header {
+    width: 90%;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* since different grid tempaltes are required for upper and lower header */
+
+.upper-header-left-content {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 50%;
+}
+.upper-header-left-content * {
+    margin-right: 30px;
+}
+.upper-header-right-content {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.upper-header-right-content * {
+    margin-left: 30px;
+}
+
+#search-box {
+    width: 100%;
+    height: 40%;
+    border-radius: 20px;
+    border: 0px;
+    background-color: var(--bg-color);
+}
+
+.lower-header-left-content {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.lower-header-left-content * {
+    margin-right: 30px;
+}
+
+.lower-header-right-content {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.lower-header-right-content * {
+    margin-left: 30px;
+}
+
+.action-buttons {
+    color: white;
+    background-color: var(--main-color);
+    height: 50px;
+    width: 100px;
+    border-radius: 100px;
+    border: 0px;
+    font-size: 14px;
+    font-weight: 900;
 }
 
 .main-content {
-    background-color: blue;
+    background-color: var(--bg-color);
+}
+
+.icons {
+    font-size: 18px;
 }

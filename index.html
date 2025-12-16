@@ -5,8 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/75068ce81f.js" crossorigin="anonymous"></script>
 </head>
 <body>
+
+    <!--  
+        PAGE STRUCTURE
+
+        main div is a grid that has 3 grid items that practically divide the page
+        page-grid (grid)
+            - sidebar
+            - header (flexbox)
+                - upper-header (flexbox)
+                    -upper-header-left-content
+                    -upper-header-right-content
+                - lower-header (flexbox)
+                    -introduction
+    -->
+
     <div class="page-grid">
         <div class="sidebar">
             <div class="logo sidebar-inner-div">
@@ -26,7 +42,33 @@
                 <h3>Privacy</h3>
             </div>
         </div>
-        <div class="header"></div>
+        <div class="header">
+            <div class="upper-header">
+                <div class="upper-header-left-content">
+                    <i class="fa-solid fa-magnifying-glass icons"></i>
+                    <input type="text" id="search-box" name="search">
+                </div>
+                <div class="upper-header-right-content">
+                    <i class="fa-regular fa-bell icons"></i>
+                    <img src="profile-image.png" alt="Profile" style="width:50px;height:50px;" id="profile-icon">
+                    <h4 id="profile-name">Morgan Oakley</h4>
+                </div>
+            </div>
+            <div class="lower-header">
+                <div class="lower-header-left-content">
+                    <img src="profile-image.png" alt="Profile" style="width:70px;height:70px;" id="profile-image">
+                    <div id="introduction">
+                        <p id="greetings">Hi There,</p>
+                        <h3 id="user-name">Morgan Oakley</h3>
+                    </div>
+                </div>
+                <div class="lower-header-right-content">
+                    <button class="action-buttons">Upload</button>
+                    <button class="action-buttons">New</button>
+                    <button class="action-buttons">Share</button>
+                </div>
+            </div>
+        </div>
         <div class="main-content"></div>
     </div>
 </body>
