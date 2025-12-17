@@ -20,7 +20,18 @@
                     -upper-header-left-content
                     -upper-header-right-content
                 - lower-header (flexbox)
-                    -introduction
+                    -lower-header-left-content
+                        -introduction
+                    -lower-header-right-content
+            - main-content (grid)
+                - projects (flexbox)
+                    - cards
+                - announcements (flexbox)
+                    - announcements-grid
+                        - announcement
+                - trending (flexbox)
+                    - trending-grid
+                        - trending-tags
     -->
 
     <div class="page-grid">
@@ -69,7 +80,49 @@
                 </div>
             </div>
         </div>
-        <div class="main-content"></div>
+        <div class="main-content">
+            <div class="projects">
+                <h3>Projects</h3>
+                <div class="projects-grid">
+                    <div class="cards"></div>
+                    <div class="cards"></div>
+                    <div class="cards"></div>
+                    <div class="cards"></div>
+                    <div class="cards"></div>
+                    <div class="cards"></div>
+                    <!-- <div class="cards"></div>
+                    <div class="cards"></div> -->
+                </div>
+            </div>
+            <div class="announcements">
+                <h3>Announcements</h3>
+                <div class="announcements-grid">
+                    <div class="announcement">
+                        <p style="font-weight: 900;" class="announcement-text-heading">Site Maintenance</p>
+                        <p class="announcement-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+                        <hr>
+                    </div>
+                    <div class="announcement">
+                        <p style="font-weight: 900;" class="announcement-text-heading">Site Maintenance</p>
+                        <p class="announcement-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+                        <hr>
+                    </div>
+                    <!-- <div class="announcement">
+                        <p style="font-weight: 900;" class="announcement-text-heading">Site Maintenance</p>
+                        <p class="announcement-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+                        <hr>
+                    </div> -->
+                </div>
+            </div>
+            <div class="trending">
+                <h3 id="trending-heading">Trending</h3>
+                <div class="trending-grid">
+                    <div class="trending-tags"></div>
+                    <div class="trending-tags"></div>
+                    <div class="trending-tags"></div>
+                </div>
+            </div>
+        </div>
     </div>
 </body>
 </html>
