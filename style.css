@@ -176,6 +176,7 @@ body {
     box-sizing: border-box;
     border: white 5px solid;
     border-radius: 15px;
+    padding: 10px;
 }
 
 .trending-grid {margin-bottom: 20px;}
@@ -192,4 +193,25 @@ body {
 
 #trending-heading {
     margin-top: 0px;
+}
+
+.trending-tags {
+    cursor: pointer;
+    box-sizing: border-box;
+    width: 100%;
+    /* border: solid black 1px; */
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.tag-icon {
+    margin-right: 20px;
+}
+
+.tag-text-name, 
+.tag-text-subtext {
+    font-size: 16px;
+    margin-bottom: 0;
+    margin-top: 0;
 }
